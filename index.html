@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruta Remoto Euro 2027 · Tu ruta al euro</title>
+<meta name="description" content="Test de 2 minutos: descubre cuál de los 72 caminos remotos para Europa va contigo, cómo cobrar en euros desde tu país y por dónde empezar.">
+<meta property="og:title" content="Ruta Remoto Euro 2027 · Tu ruta al euro">
+<meta property="og:description" content="72 caminos para trabajar en remoto para Europa desde Latinoamérica, con cuentas para cobrar, CV listos, contactos y planner 2027.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="theme-color" content="#0E1A3A">
+<link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script src="assets/track.js"></script>
+<style>
+:root{--bg:#F4F7FE;--card:#fff;--line:#DDE4F5;--tx:#0E1A3A;--dim:#56617E;--b:#1D46C9;--b2:#12308F;--y:#FFD84D;--g:#16A34A;--g2:#11803A;--sh:0 10px 30px rgba(14,26,58,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Nunito,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-weight:900;line-height:1.08;letter-spacing:-.015em}
+.hand{font-family:Caveat,cursive;color:var(--y);font-size:27px;line-height:1}
+em{font-style:normal;background:linear-gradient(transparent 55%,var(--y) 55%)}
+.top{background:var(--tx);color:#fff;text-align:center;font-weight:800;font-size:13px;padding:8px 12px;letter-spacing:.02em}
+.top b{color:var(--y)}
+.btn{display:block;width:100%;text-align:center;background:var(--g);color:#fff;font-weight:900;font-size:18px;padding:17px 18px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;box-shadow:0 6px 0 var(--g2)}
+.btn:active{transform:translateY(2px);box-shadow:0 4px 0 var(--g2)}
+.btn.blue{background:var(--b);box-shadow:0 6px 0 var(--b2)}
+.small{font-size:13.5px;color:var(--dim)}
+/* quiz */
+#quiz{background:var(--tx);color:#fff;min-height:100svh;padding:18px 0 40px}
+.pbar{height:7px;background:rgba(255,255,255,.14);border-radius:9px;overflow:hidden;margin:6px 0 20px}
+.pbar i{display:block;height:100%;width:0;background:var(--y);transition:width .35s}
+.intro h1{font-size:34px;margin:8px 0 14px}
+.intro h1 em{color:var(--tx)}
+.intro .ph{border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.35);margin:6px auto 16px;width:72%;transform:rotate(-2deg)}
+.lead{font-size:17px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.chips span{border:1.5px solid rgba(255,255,255,.3);border-radius:99px;padding:5px 11px;font-size:13px;font-weight:800}
+.qn{font-size:12px;font-weight:900;letter-spacing:.12em;color:var(--y)}
+.qt{font-size:25px;font-weight:900;line-height:1.15;margin:6px 0 16px}
+.opt{display:block;width:100%;text-align:left;background:#fff;color:var(--tx);border:0;border-radius:12px;padding:15px 16px;margin-bottom:10px;font:800 16.5px Nunito,sans-serif;cursor:pointer;box-shadow:0 4px 0 #B7C2DE}
+.opt:active{transform:translateY(2px)}
+.inp,select.inp{width:100%;border:0;border-radius:12px;padding:15px;font:700 17px Nunito,sans-serif;margin-bottom:10px;color:var(--tx);background:#fff}
+.tel{display:flex;gap:8px}.tel .cc{flex:0 0 92px;text-align:center}
+.cons{display:flex;gap:9px;font-size:12.5px;color:#CCD6F0;margin:4px 0 14px;align-items:flex-start}
+.cons input{margin-top:3px;width:18px;height:18px;flex:0 0 18px}
+.err{color:#FFB4A8;font-weight:800;font-size:14px;min-height:20px;margin-bottom:6px}
+.back{background:none;border:0;color:#B7C2DE;font:700 14px Nunito;margin-top:14px;cursor:pointer}
+.fade{animation:f .35s ease}@keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.bp{background:#fff;color:var(--tx);border-radius:16px;overflow:hidden;box-shadow:var(--sh)}
+.bp .bimg{position:relative;background:#E6ECFA}.bp .bimg img{width:100%;max-height:260px;object-fit:cover;object-position:top}
+.bp .tagb{position:absolute;left:12px;top:12px;background:var(--y);color:var(--tx);font-weight:900;font-size:11px;letter-spacing:.08em;padding:5px 9px;border-radius:6px}
+.bp h3{font-size:22px;padding:16px 16px 4px}.bp p{padding:0 16px 10px;font-size:15.5px}
+.bp .pr{color:var(--dim);font-size:13.5px}.bp .btn{margin:6px 16px 16px;width:calc(100% - 32px)}
+.load{text-align:center;padding-top:40px}.ring{width:54px;height:54px;border:5px solid rgba(255,255,255,.2);border-top-color:var(--y);border-radius:50%;margin:0 auto 18px;animation:r 1s linear infinite}@keyframes r{to{transform:rotate(360deg)}}
+.load ul{list-style:none;text-align:left;display:inline-block;margin-top:10px}.load li{opacity:.25;transition:opacity .3s;font-weight:800;margin:6px 0}.load li.on{opacity:1}
+.skip{text-align:center;margin-top:18px}.skip a{color:#B7C2DE;font-size:13.5px}
+/* resultado + oferta */
+section{padding:46px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tag{display:inline-block;background:var(--b);color:#fff;border-radius:6px;font-weight:900;font-size:11.5px;letter-spacing:.09em;padding:5px 10px}
+h2{font-size:29px;margin:10px 0 12px}
+h3{font-size:24px;margin:10px 0 10px}
+.paths{margin:14px 0}.path{display:flex;gap:12px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px;margin-bottom:9px}
+.path .n{flex:0 0 38px;height:38px;border-radius:50%;background:var(--y);display:grid;place-items:center;font-weight:900}
+.path b{display:block}
+.box{background:#fff;border:2px dashed var(--b);border-radius:14px;padding:14px 16px;margin:14px 0}
+.box.y{background:#FFF7D1;border-color:#E8B800}
+.list{list-style:none;margin:10px 0}.list li{padding:9px 0 9px 32px;position:relative;border-bottom:1px solid var(--line);font-size:16px}
+.list li:before{content:'✓';position:absolute;left:4px;top:8px;color:var(--g);font-weight:900;font-size:18px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.gal img{border-radius:10px;box-shadow:var(--sh);border:1px solid var(--line)}
+.gal figure figcaption{font-size:12.5px;color:var(--dim);margin-top:5px;font-weight:700}
+.price{background:var(--tx);color:#fff;border-radius:18px;padding:22px 18px;text-align:center;box-shadow:var(--sh)}
+.price .hand{font-size:26px}.price h3{color:#fff}.price .cd{font-weight:900;color:var(--y);font-size:22px;margin:6px 0 2px}
+.price .small{color:#B7C2DE}
+.faq details{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px 15px;margin-bottom:9px}
+.faq summary{font-weight:900;cursor:pointer}.faq p{margin-top:8px;font-size:15px}
+.dock{position:fixed;left:0;right:0;bottom:-90px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(14,26,58,.96);transition:bottom .3s;z-index:9}
+.dock.on{bottom:0}.dock .btn{max-width:528px;margin:0 auto;font-size:16.5px;padding:14px}
+footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
+footer a{color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="top">LANZAMIENTO 2027 · precio especial hasta el <b>31/12</b> · soporte por WhatsApp</div>
+
+<div id="quiz"><div class="wrap">
+  <div class="pbar"><i id="bar"></i></div>
+  <div id="qbody"></div>
+  <div class="skip" id="skipw"><a href="#oferta" id="pular" data-t="saltar_test">prefiero ver el kit directo</a></div>
+</div></div>
+
+<div id="conteudo" hidden>
+<section id="oferta"><div class="wrap">
+  <div id="res"></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <span class="tag">QUÉ RECIBES</span>
+  <h2>Todo lo que necesitas para <em>trabajar para Europa</em> desde tu país</h2>
+  <p class="lead">No es un curso. Es un kit de herramientas listo para usar, en español, con enlaces oficiales revisados el 03/12/2026.</p>
+  <ul class="list">
+    <li><b>72 caminos remotos</b> explicados uno por uno: qué haces, qué necesitas, dónde buscar clientes y el paso a paso del día 1.</li>
+    <li><b>Cómo cobrar en euros desde tu país</b>: qué cuenta funciona en México, Colombia, Perú, Chile, Argentina, Ecuador y Uruguay, y qué hacer si una no te acepta.</li>
+    <li><b>10 currículos listos para editar</b> (Word), en el formato que leen las empresas europeas.</li>
+    <li><b>52 agencias en España</b> con web oficial, más portales de empleo remoto y directorios.</li>
+    <li><b>Mensajes y propuestas listos</b>: e-mail en frío, LinkedIn, seguimiento, propuesta, factura en euros y contrato simple.</li>
+    <li><b>10 preguntas de entrevista</b> con respuestas modelo y cómo hablar de horario.</li>
+    <li><b>Calculadora de tarifa en euros</b> (Excel) y cuadro de husos horarios Madrid ↔ tu ciudad.</li>
+    <li><b>Planner 2027</b>: 30 días en 5 semanas + 12 meses, para no quedarte en la teoría.</li>
+  </ul>
+  <div class="gal">
+    <figure><img src="assets/mapa-72-caminos.jpg" alt="Mapa de los 72 caminos" loading="lazy"><figcaption>Mapa de los 72 caminos</figcaption></figure>
+    <figure><img src="assets/cobrar-euros-por-pais.jpg" alt="Cómo cobrar en euros por país" loading="lazy"><figcaption>Cobrar en euros, país por país</figcaption></figure>
+    <figure><img src="assets/curriculo-pronto.jpg" alt="Currículo listo" loading="lazy"><figcaption>10 CV listos para editar</figcaption></figure>
+    <figure><img src="assets/agencias-espana.jpg" alt="Agencias en España" loading="lazy"><figcaption>52 agencias en España</figcaption></figure>
+    <figure><img src="assets/quadro-fusos.jpg" alt="Husos horarios" loading="lazy"><figcaption>Horario Madrid ↔ tu ciudad</figcaption></figure>
+    <figure><img src="assets/planner-semanas.jpg" alt="Planner 2027" loading="lazy"><figcaption>Planner 2027</figcaption></figure>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="tag">POR QUÉ EUROPA</span>
+  <h2>España contrata <em>en español</em>. Y su tarde es tu mañana.</h2>
+  <p class="lead">Cuando en Madrid son las 14:00, en Bogotá y Lima son las 8:00 y en Ciudad de México las 7:00. Las empresas españolas trabajan en tu idioma y su horario de tarde coincide con tu mañana.</p>
+  <p class="lead">El 03/12/2026, InfoJobs (el mayor portal de empleo de España) tenía <b>6.194 ofertas de teletrabajo</b> publicadas. El kit te muestra dónde están estas oportunidades y cómo presentarte.</p>
+  <div class="box y"><b>Sin promesas mágicas.</b> El resultado depende de tu esfuerzo, de tu camino y del mercado. El kit te da las herramientas y el paso a paso; el trabajo lo haces tú.</div>
+</div></section>
+
+<section class="alt"><div class="wrap" id="cta2">
+  <div class="price">
+    <div class="hand">lanzamiento 2027</div>
+    <h3>Ruta Remoto Euro 2027</h3>
+    <p>Kit completo en PDF + 10 CV en Word + calculadora en Excel</p>
+    <div class="cd" id="cd">termina el 31/12</div>
+    <p class="small" style="margin-bottom:14px">El precio aparece en tu moneda en la página de pago.</p>
+    <a class="btn" data-ck href="CHECKOUT_AQUI" data-t="cta_oferta">Quiero mi Ruta al euro →</a>
+    <p class="small" style="margin-top:10px">Acceso por e-mail apenas se confirma el pago · garantía de 7 días</p>
+  </div>
+</div></section>
+
+<section><div class="wrap faq">
+  <span class="tag">DUDAS</span>
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Necesito hablar inglés?</summary><p>No para empezar. Muchos caminos son con clientes de España, en español. El kit marca en cada camino si el inglés ayuda o es necesario.</p></details>
+  <details><summary>¿Necesito pasaporte europeo o mudarme?</summary><p>No. El kit es para trabajar en remoto desde tu país, como freelancer o contratista, cobrando por plataformas o cuentas que reciben euros.</p></details>
+  <details><summary>¿Cómo recibo el kit?</summary><p>Apenas se confirma el pago, llega a tu e-mail el enlace para descargar el PDF, los currículos y la calculadora. Funciona en celular y en computador.</p></details>
+  <details><summary>¿En qué moneda pago?</summary><p>En la moneda de tu país. La página de pago muestra el valor convertido y los medios disponibles para ti (tarjeta, OXXO, SPEI, PSE, Nequi, Mercado Pago, SafetyPay, según el país).</p></details>
+  <details><summary>¿Y si no me gusta?</summary><p>Tienes 7 días de garantía. Si no es para ti, pides el reembolso dentro de ese plazo.</p></details>
+  <details><summary>¿Esto es una oferta de empleo?</summary><p>No. Es un kit de información y herramientas. No somos agencia ni intermediamos contrataciones.</p></details>
+  <a class="btn" data-ck href="CHECKOUT_AQUI" data-t="cta_faq" style="margin-top:16px">Quiero el kit →</a>
+  <p class="small" style="text-align:center;margin-top:12px">¿Dudas? <a href="https://wa.me/5588997910423?text=Hola!%20Tengo%20una%20duda%20sobre%20la%20Ruta%20Remoto%20Euro%202027." target="_blank" rel="noopener" data-t="wa_faq">Habla con soporte por WhatsApp</a></p>
+</div></section>
+</div>
+
+<div class="dock" id="dock"><a class="btn" data-ck href="CHECKOUT_AQUI" data-t="cta_barra">Quiero mi Ruta al euro →</a></div>
+<footer><div class="wrap">Ruta Remoto Euro 2027 · @yannzheus · Soporte WhatsApp +55 88 99791-0423<br>Este sitio no forma parte de Facebook ni de Meta Platforms. Resultados dependen de cada persona; no garantizamos ingresos ni empleo.</div></footer>
+
+<script>
+(function(){
+  var R=window.RUTA,fb=R.fb;
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+  var PA={MX:['México','52','Ciudad de México','7:00 a 11:00'],CO:['Colombia','57','Bogotá','8:00 a 12:00'],PE:['Perú','51','Lima','8:00 a 12:00'],CL:['Chile','56','Santiago','10:00 a 14:00'],AR:['Argentina','54','Buenos Aires','10:00 a 14:00'],EC:['Ecuador','593','Quito','8:00 a 12:00'],UY:['Uruguay','598','Montevideo','10:00 a 14:00'],OT:['Otro país','','tu ciudad','según tu huso']};
+  var WISE={CO:1,PE:1,CL:1,AR:1,UY:1};
+  var B={
+    contactos:{img:'assets/agencias-espana.jpg',t:'+ Contactos en Europa',s:'Agencias de Portugal, Alemania, Francia e Italia con web oficial, además de las 52 de España del kit.',p:'Más empresas a quien escribir, en más países, desde el primer día.'},
+    ingles:{img:'assets/curriculo-pronto.jpg',t:'Kit en inglés: CV, LinkedIn y entrevista',s:'Tu currículo y tu perfil de LinkedIn en inglés, con respuestas de entrevista listas para practicar.',p:'Para cuando el cliente europeo te escribe en inglés y no quieres perder la oportunidad.'},
+    propuestas:{img:'assets/camino-exemplo.jpg',t:'Propuestas listas para plataformas',s:'Modelos de propuesta y perfil para Malt, Workana, Upwork y Fiverr, por tipo de servicio.',p:'Copias, ajustas en 2 minutos y envías. Sin quedarte en blanco frente al cliente.'}
+  };
+  var Q=[
+    {intro:true},
+    {k:'nome',t:'Para empezar: ¿cómo te llamas?',open:true,ph:'Tu nombre',max:30},
+    {k:'pais',t:function(){return pn()+', ¿desde qué país trabajarías?'},o:['MX','CO','PE','CL','AR','EC','UY','OT'],lab:function(c){return PA[c][0]}},
+    {k:'wpp',tel:true,t:function(){return '¿Cuál es tu WhatsApp?'},sub:'Por ahí te enviamos tu resultado y te ayudamos si tienes dudas.'},
+    {k:'prof',t:function(){return pn()+', ¿qué sabes hacer hoy o en qué trabajas?'},open:true,ph:'Ej.: diseño, ventas, atención al cliente, profesor'},
+    {bump:'contactos'},
+    {k:'quer',t:'¿Qué buscas en Europa?',o:['Clientes fijos como freelancer','Un trabajo remoto para una empresa','Vender un servicio a agencias','Todavía no sé, quiero ver opciones']},
+    {k:'ing',t:'¿Cómo está tu inglés?',o:['No hablo inglés','Básico, leo un poco','Intermedio','Avanzado']},
+    {bump:'ingles'},
+    {k:'tempo',t:'¿Cuánto tiempo tienes por día?',o:['Hasta 2 horas','De 2 a 4 horas','6 horas o más']},
+    {k:'equip',t:'¿Qué tienes en casa?',o:['Solo el celular','Computador o notebook','Computador, audífonos e internet buena']},
+    {k:'trava',t:'¿Qué te frena hoy?',o:['No sé por dónde empezar','No sé cómo cobrar en euros','Miedo a estafas','Mi currículo no está listo']},
+    {bump:'propuestas'}
+  ];
+  var NQ=Q.filter(function(x){return !x.bump&&!x.intro}).length,A={},i=0;
+  var body=document.getElementById('qbody'),bar=document.getElementById('bar');
+  function qnum(){var c=0;for(var k=0;k<=i;k++)if(!Q[k].bump&&!Q[k].intro)c++;return c}
+  function pn(){return (A.nome||'').split(' ')[0]}
+  function tt(q){return typeof q.t==='function'?q.t():q.t}
+  function dig(v){return String(v||'').replace(/\D/g,'')}
+  function sendLead(etapa){
+    var d={oferta:'ruta-remoto-euro-2027',etapa:etapa,nome:A.nome||'',whatsapp:A.wppFull||'',pais:A.pais||'',profissao:A.prof||'',quer:A.quer||'',ingles:A.ing||'',tempo:A.tempo||'',equipamento:A.equip||'',trava:A.trava||'',pagina:location.href.split('?')[0],quando:new Date().toISOString()};
+    for(var k in R.qs)d[k]=R.qs[k];
+    ls('ruta_lead',JSON.stringify(d));
+    if(R.LEAD_URL){try{fetch(R.LEAD_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d),keepalive:true}).catch(function(){})}catch(e){}}
+  }
+  function render(){
+    var q=Q[i],h;
+    bar.style.width=((qnum()-(q.bump?0:1))/NQ*100)+'%';
+    if(q.intro){
+      bar.parentNode.style.visibility='hidden';
+      h='<div class="intro"><div class="hand">tu ruta al euro</div>'+
+        '<h1>Trabaja en remoto para Europa y <em>cobra en euros</em> desde tu país en 2027.</h1>'+
+        '<img class="ph" src="assets/capa.jpg" alt="Kit Ruta Remoto Euro 2027">'+
+        '<p class="lead">Haz el test de 2 minutos y descubre cuál de los <b>72 caminos remotos</b> va contigo, qué cuenta usar para cobrar en tu país y en qué horario trabajarías.</p>'+
+        '<div class="chips"><span>⏱ 2 minutos</span><span>🇪🇸 clientes en español</span><span>€ cobrar en euros</span></div>'+
+        '<button class="btn" id="qn" data-t="quiz_empezar">Empezar el test →</button></div>';
+      body.innerHTML=h;body.className='fade';
+      document.getElementById('qn').onclick=function(){fb('trackCustom','QuizStart');i++;render()};return;
+    }
+    bar.parentNode.style.visibility='';
+    if(q.bump){var b=B[q.bump];
+      fb('trackCustom','BumpView',{bump:q.bump});
+      h='<div class="bp"><div class="bimg"><img src="'+b.img+'" alt=""><span class="tagb">CREEMOS QUE ES PARA TI</span></div>'+
+        '<h3>'+b.t+'</h3><p>'+b.s+'</p><p>'+b.p+'</p><p class="pr">Opcional · aparece en la página de pago, en tu moneda</p>'+
+        '<button class="btn blue" id="qn" data-t="bump_'+q.bump+'">Entendido, seguir →</button></div>';
+    } else {
+      h='<div class="qn">PASO '+qnum()+' DE '+NQ+'</div><div class="qt">'+tt(q)+'</div>'+(q.sub?'<p class="small" style="margin:-6px 0 12px;color:#CCD6F0">'+q.sub+'</p>':'');
+      if(q.tel){var cc=A.pais&&PA[A.pais][1]?PA[A.pais][1]:'';
+        h+='<div class="tel"><input class="inp cc" id="qc2" inputmode="numeric" value="+'+cc+'" aria-label="Código de país"><input class="inp" id="qi" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="Tu número" value="'+esc(A.wpp||'')+'"></div>'+
+          '<label class="cons"><input type="checkbox" id="qc"'+(A.ok?' checked':'')+'><span>Acepto que Ruta Remoto me escriba por WhatsApp sobre mi resultado y el kit. Puedo pedir salir cuando quiera. No vendemos ni compartimos tus datos.</span></label>'+
+          '<div class="err" id="qe"></div><button class="btn" id="qn" data-t="quiz_whatsapp">Continuar →</button>';}
+      else if(q.open){h+='<input class="inp" id="qi" autocomplete="off" placeholder="'+q.ph+'" maxlength="'+(q.max||60)+'" value="'+esc(A[q.k]||'')+'"><div class="err" id="qe"></div><button class="btn" id="qn" data-t="quiz_'+q.k+'">Continuar →</button>'}
+      else{q.o.forEach(function(o,j){h+='<button class="opt" data-j="'+j+'" data-t="quiz_'+q.k+'">'+(q.lab?q.lab(o):o)+'</button>'})}
+    }
+    if(i>1)h+='<button class="back" id="qb" data-t="quiz_volver">← volver</button>';
+    body.innerHTML=h;body.className='';void body.offsetWidth;body.className='fade';
+    if(q.bump){document.getElementById('qn').onclick=next}
+    else if(q.tel){var ti=document.getElementById('qi');
+      function gt(){var c=dig(document.getElementById('qc2').value),d=dig(ti.value),e=document.getElementById('qe');
+        if(!c||d.length<7||d.length>12){e.textContent='Revisa el número, por favor (con código de país).';ti.focus();return}
+        if(!document.getElementById('qc').checked){e.textContent='Marca la autorización para recibir tu resultado.';return}
+        A.wpp=d;A.wppFull=c+d;A.ok=true;sendLead('contato');
+        try{if(window.fbq&&/^\d+$/.test(R.PIXEL)){fbq('init',R.PIXEL,{ph:A.wppFull,fn:pn().toLowerCase(),country:(A.pais!=='OT'?A.pais.toLowerCase():undefined)});fbq('track','Lead',{content_name:'quiz_contacto',content_category:A.pais})}}catch(x){}
+        next()}
+      document.getElementById('qn').onclick=gt;ti.onkeydown=function(e){if(e.key==='Enter')gt()};}
+    else if(q.open){var inp=document.getElementById('qi');
+      function go(){var v=inp.value.trim();if(v.length<2){document.getElementById('qe').textContent=q.k==='nome'?'Escribe tu nombre, por favor.':'Cuéntanos qué sabes hacer (o "estudiante").';inp.focus();return}A[q.k]=v;next()}
+      document.getElementById('qn').onclick=go;inp.onkeydown=function(e){if(e.key==='Enter')go()};setTimeout(function(){inp.focus()},50)}
+    else{body.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){A[q.k]=q.o[+b.dataset.j];next()}})}
+    var bb=document.getElementById('qb');if(bb)bb.onclick=function(){i--;render()};
+    if(i>0)document.getElementById('quiz').scrollIntoView({block:'start'});
+  }
+  function next(){if(!Q[i].bump)fb('trackCustom','QuizStep',{step:qnum(),pregunta:Q[i].k});i++;if(i<Q.length)render();else done()}
+  function caminos(){
+    var p=[],s=(A.prof||'').toLowerCase(),q=A.quer||'',ing=A.ing||'';
+    if(/dise|canva|ilustr|creativ|foto/.test(s))p.push(['Diseño de piezas para redes','agencias de marketing en España'],['Edición de video corto','creadores y marcas europeas']);
+    else if(/venta|vend|comerc|setter|closer/.test(s))p.push(['Appointment setter','agenda reuniones para empresas españolas'],['Prospección por LinkedIn','B2B, pago por reunión o fijo']);
+    else if(/profe|docen|enseñ|educa|maestr/.test(s))p.push(['Profesor de español online','alumnos de toda Europa'],['Creación de materiales didácticos','academias y editoriales']);
+    else if(/atenci|cliente|recep|call|soporte/.test(s))p.push(['Atención al cliente para e-commerce','tiendas online españolas'],['Soporte por chat y e-mail','turno de tarde de España = tu mañana']);
+    else if(/program|desarroll|web|ti\b|sistem|dev/.test(s))p.push(['Desarrollo web para agencias','WordPress, Shopify, Webflow'],['QA y pruebas de software','proyectos europeos remotos']);
+    else if(/contab|finan|admin|asisten|secret/.test(s))p.push(['Asistente virtual','emprendedores y pymes en España'],['Gestión administrativa remota','facturas, agenda y correo']);
+    else if(/redac|escrit|periodi|tradu|letras|copy/.test(s))p.push(['Redacción SEO en español','agencias y blogs de España'],['Traducción y revisión','plataformas como ProZ']);
+    else if(/market|social|redes|community|ads/.test(s))p.push(['Social media manager','pymes españolas y agencias'],['Gestor de anuncios','Meta y Google Ads para clientes europeos']);
+    else p.push(['Asistente virtual','emprendedores y pymes en España'],['Atención al cliente para e-commerce','tiendas online españolas']);
+    if(/agencias/.test(q))p.push(['Servicio "llave en mano" para agencias','les vendes una tarea que repiten cada semana']);
+    else if(/empresa/.test(q))p.push(['Portales de empleo remoto','InfoJobs teletrabajo, Remotive, Get on Board']);
+    else if(/Avanzado|Intermedio/.test(ing))p.push(['Clientes en inglés','Upwork y Malt para toda Europa']);
+    else p.push(['Malt España','plataforma europea de freelancers en español']);
+    return p.slice(0,3);
+  }
+  function done(){
+    bar.style.width='100%';
+    body.innerHTML='<div class="load fade"><div class="ring"></div><div class="qt" style="margin:0 0 8px">Un momento, '+esc(pn())+'...</div><ul><li>✓ Leyendo tus respuestas</li><li>✓ Cruzando con los 72 caminos</li><li>✓ Armando tu ruta al euro</li></ul></div>';
+    var lis=body.querySelectorAll('.load li');[0,1,2].forEach(function(k){setTimeout(function(){lis[k].classList.add('on')},450+k*650)});
+    setTimeout(result,2500);
+  }
+  function result(){
+    var pa=PA[A.pais||'OT'],p=caminos();
+    ls('ruta_nome',A.nome||'');ls('ruta_pais',A.pais||'');
+    sendLead('completo');
+    fb('trackCustom','QuizComplete',{pais:A.pais||'',quer:A.quer||''});
+    body.innerHTML='<div class="fade"><div class="qn">¡LISTO, '+esc(pn()).toUpperCase()+'!</div><div class="qt">Tu resultado está abajo ↓</div></div>';
+    document.getElementById('skipw').hidden=true;
+    document.getElementById('conteudo').hidden=false;
+    var cobro=WISE[A.pais]?'En <b>'+pa[0]+'</b> puedes abrir una cuenta que recibe euros (el kit trae el paso a paso y la alternativa si no te aprueban).':
+      (A.pais==='MX'||A.pais==='EC')?'En <b>'+pa[0]+'</b> la cuenta más conocida no acepta residentes: el kit te muestra las alternativas que sí funcionan (plataformas que pagan por ti, Payoneer, Deel y transferencia bancaria).':'El kit trae una tabla por país con la cuenta para cobrar y qué hacer si una no te acepta.';
+    var h='<span class="tag">TU RESULTADO</span><h3>Tu ruta al euro, <em>'+esc(pn())+'</em></h3>'+
+      '<p class="lead">Por lo que contaste ('+esc(A.prof||'')+'), estos son 3 caminos para empezar primero:</p><div class="paths">';
+    p.forEach(function(x,j){h+='<div class="path"><div class="n">0'+(j+1)+'</div><div><b>'+x[0]+'</b><span class="small">'+x[1]+'</span></div></div>'});
+    h+='</div><div class="box"><b>💶 Cómo cobrarías:</b> '+cobro+'</div>'+
+      '<div class="box"><b>🕑 Tu horario:</b> la tarde de España (14:00 a 18:00 en Madrid) es de <b>'+pa[3]+'</b> en '+pa[2]+'.</div>'+
+      (/estafa/.test(A.trava||'')?'<div class="box y">Dijiste que tienes miedo a estafas: el kit tiene un capítulo solo sobre eso, con las señales de cada tipo de golpe.</div>':'')+
+      '<p class="lead">Estos caminos están en la <b>Ruta Remoto Euro 2027</b>, con dónde buscar clientes, paso a paso, CV listo y mensajes, junto con otros 69 caminos.</p>'+
+      '<a class="btn" data-ck href="CHECKOUT_AQUI" data-t="cta_resultado">Quiero mi Ruta al euro →</a>'+
+      '<p class="small" style="margin-top:10px;text-align:center">El precio aparece en tu moneda en el pago · acceso por e-mail · garantía de 7 días</p>';
+    var res=document.getElementById('res');res.innerHTML=h;R.wire(res);
+    R.watchOffer(res);
+    setTimeout(function(){document.getElementById('oferta').scrollIntoView({behavior:'smooth'})},250);
+  }
+  render();
+  document.getElementById('pular').onclick=function(e){e.preventDefault();fb('trackCustom','SkipQuiz');var c=document.getElementById('conteudo');c.hidden=false;this.parentNode.hidden=true;
+    document.getElementById('res').innerHTML='<span class="tag">EL KIT</span><h3>Ruta Remoto Euro 2027</h3><img src="assets/capa.jpg" alt="" style="width:62%;margin:10px auto 16px;border-radius:12px;box-shadow:var(--sh)"><a class="btn" data-ck href="CHECKOUT_AQUI" data-t="cta_directo">Quiero mi Ruta al euro →</a><p class="small" style="margin-top:10px;text-align:center">El precio aparece en tu moneda en el pago</p>';
+    R.wire(c);R.watchOffer(document.getElementById('res'));c.scrollIntoView({behavior:'smooth'})};
+  R.watchOffer(document.getElementById('cta2'));
+  // conta regressiva ate 31/12 (horario de Madrid)
+  var end=new Date('2026-12-31T23:59:59+01:00').getTime(),cd=document.getElementById('cd');
+  function tick(){var s=Math.max(0,Math.floor((end-Date.now())/1000));var dd=Math.floor(s/86400),hh=Math.floor(s%86400/3600),mm=Math.floor(s%3600/60);cd.textContent=s?('termina en '+dd+'d '+hh+'h '+mm+'min'):'última oportunidad'}
+  tick();setInterval(tick,30000);
+  var dock=document.getElementById('dock');
+  window.addEventListener('scroll',function(){dock.classList.toggle('on',!document.getElementById('conteudo').hidden&&window.scrollY>900)},{passive:true});
+})();
+</script>
+</body>
+</html>
