@@ -20,5 +20,7 @@ p{font-size:16.5px;line-height:1.55;margin-bottom:12px;color:#E6ECFA}.card{backg
 <a class="btn" data-t="wa_gracias" href="https://wa.me/5588997910423?text=Hola!%20Compr%C3%A9%20la%20Ruta%20Remoto%20Euro%202027." target="_blank" rel="noopener">Hablar con soporte por WhatsApp →</a>
 <p class="s" style="margin-top:16px">Soporte: WhatsApp +55 88 99791-0423 · @yannzheus</p>
 </div>
-<script>try{localStorage.setItem('ruta_paid','1')}catch(e){}window.RUTA.fb('trackCustom','GraciasView');</script>
+<script>try{localStorage.setItem('ruta_paid','1')}catch(e){}
+if(/[?&]up=1/.test(location.search)){var c=document.createElement('div');c.className='card';c.innerHTML='<p><b>¡Bienvenido al Acompañamiento 30 días!</b> Escríbenos ahora por WhatsApp con tu nombre y tu país para agendar tu llamada inicial.</p>';document.querySelector('.card').after(c)}
+window.RUTA.fb('trackCustom','GraciasView',{upsell:/[?&]up=1/.test(location.search)});</script>
 </body></html>
