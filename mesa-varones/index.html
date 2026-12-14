@@ -167,14 +167,14 @@ footer .brand{font-family:'Fraunces',serif;font-size:20px;color:var(--cream);mar
 
 <section class="cr" id="planes"><div class="w">
  <h2>Elige tu plan</h2>
- <p class="c">Pagas una sola vez. El precio aparece en tu moneda al pagar.</p>
+ <p class="c">Pagas una sola vez. El precio en tu moneda es aproximado; al pagar ves el valor exacto.</p>
  <div class="plans">
   <div class="plan"><h3>Plan Inicial</h3>
-   <div class="price"><b>US$ 4,97</b><small>pago único</small></div>
+   <div class="price"><b data-usd="4.97">US$ 4,97</b><small data-sub>pago único</small></div>
    <ul><li>26 encuentros (Temporadas 1 y 2: hogar y trabajo)</li><li>Guía del Facilitador</li><li>PDF para imprimir o usar en el celular</li><li class="no">Temporadas 3 y 4 (amistad y dominio propio)</li></ul>
    <a class="btn" data-ck="inicial" href="#">Quiero el Plan Inicial</a></div>
   <div class="plan top"><span class="tag nar">El más completo</span><h3>Plan Completo</h3>
-   <div class="price"><b>US$ 7,97</b><small>pago único</small></div>
+   <div class="price"><b data-usd="7.97">US$ 7,97</b><small data-sub>pago único</small></div>
    <ul><li><b>52 encuentros: el año entero</b></li><li>Las 4 temporadas: hogar, trabajo, amistad y dominio propio</li><li>Guía del Facilitador</li><li>Mapa del año para planificar las fechas</li><li>PDF para imprimir o usar en el celular</li></ul>
    <a class="btn" data-ck="completo" href="#">Quiero el Plan Completo</a></div>
  </div>
@@ -209,7 +209,7 @@ footer .brand{font-family:'Fraunces',serif;font-size:20px;color:var(--cream);mar
 <footer><div class="brand">Mesa de Varones</div>
 © 2026 · Mesa de Varones · 52 encuentros para grupos de hombres · Todos los derechos reservados<br>Material digital en PDF. Este sitio no está afiliado a Facebook ni a Meta Platforms, Inc.</footer>
 
-<div class="dock" id="dock"><span><b>52 encuentros + Guía</b>desde US$ 4,97</span><a class="btn" href="#planes">Lo quiero</a></div>
+<div class="dock" id="dock"><span><b>52 encuentros + Guía</b>desde <i data-usd="4.97" style="font-style:normal">US$ 4,97</i></span><a class="btn" href="#planes">Lo quiero</a></div>
 <script>
 (function(){
   var CK={inicial:CFG.CHECKOUT_INICIAL,completo:CFG.CHECKOUT_COMPLETO},VAL={inicial:4.97,completo:7.97};
@@ -237,5 +237,22 @@ footer .brand{font-family:'Fraunces',serif;font-size:20px;color:var(--cream);mar
   all();setTimeout(all,1500);setTimeout(all,4000);
   document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[data-ck]');if(a)fix(a)},true);
 }catch(e){}})();
+</script>
+<script>
+/* Precio en moneda local: país por ?pais=XX o por zona horaria; tipo de cambio en vivo con respaldo fijo. */
+(function(){
+var TZ={'America/Mexico_City':'MX','America/Monterrey':'MX','America/Merida':'MX','America/Cancun':'MX','America/Chihuahua':'MX','America/Mazatlan':'MX','America/Tijuana':'MX','America/Hermosillo':'MX','America/Matamoros':'MX','America/Bahia_Banderas':'MX','America/Ojinaga':'MX','America/Ciudad_Juarez':'MX','America/Bogota':'CO','America/Lima':'PE','America/Santiago':'CL','America/Punta_Arenas':'CL','America/Buenos_Aires':'AR','America/Argentina/Buenos_Aires':'AR','America/Argentina/Cordoba':'AR','America/Argentina/Mendoza':'AR','America/Argentina/Salta':'AR','America/Argentina/Jujuy':'AR','America/Argentina/Tucuman':'AR','America/Argentina/San_Juan':'AR','America/Argentina/San_Luis':'AR','America/Argentina/Catamarca':'AR','America/Argentina/La_Rioja':'AR','America/Argentina/Rio_Gallegos':'AR','America/Argentina/Ushuaia':'AR','America/Guayaquil':'EC','America/Montevideo':'UY','America/La_Paz':'BO','America/Asuncion':'PY','America/Guatemala':'GT','America/Santo_Domingo':'DO','America/Costa_Rica':'CR','America/Panama':'PA','America/El_Salvador':'SV','America/Tegucigalpa':'HN','America/Managua':'NI','America/Caracas':'VE','Europe/Madrid':'ES','America/Puerto_Rico':'PR'};
+var CUR={MX:'MXN',CO:'COP',PE:'PEN',CL:'CLP',AR:'ARS',UY:'UYU',BO:'BOB',PY:'PYG',GT:'GTQ',DO:'DOP',CR:'CRC',HN:'HNL',NI:'NIO',ES:'EUR'};
+var FIX={MXN:18.5,COP:4000,PEN:3.75,CLP:950,ARS:1250,UYU:40,BOB:6.9,PYG:7600,GTQ:7.7,DOP:62,CRC:505,HNL:26,NIO:36.7,EUR:0.92};
+var LOC={MX:'es-MX',CO:'es-CO',PE:'es-PE',CL:'es-CL',AR:'es-AR',UY:'es-UY',BO:'es-BO',PY:'es-PY',GT:'es-GT',DO:'es-DO',CR:'es-CR',HN:'es-HN',NI:'es-NI',ES:'es-ES'};
+var q=new URLSearchParams(location.search), pais=(q.get('pais')||'').toUpperCase();
+if(!pais){try{pais=TZ[Intl.DateTimeFormat().resolvedOptions().timeZone]||'';}catch(e){}}
+var cur=CUR[pais]; if(!cur) return; /* USD (EC, PA, SV, PR, VE, otros): queda en dólares */
+function round(v,c){ if(v>=1000) return Math.ceil(v/10)*10; if(v>=100) return Math.ceil(v); if(v>=10) return Math.ceil(v); return Math.ceil(v*10)/10; }
+function fmt(v){ var d=v<100&&v%1?2:0; try{return new Intl.NumberFormat(LOC[pais],{style:'currency',currency:cur,minimumFractionDigits:d,maximumFractionDigits:d}).format(v);}catch(e){return cur+' '+v;} }
+function apply(r){ document.querySelectorAll('[data-usd]').forEach(function(el){ var u=parseFloat(el.getAttribute('data-usd')); var v=round(u*r,cur); el.textContent=fmt(v)+' '+cur; var sub=el.parentNode.querySelector('[data-sub]'); if(sub) sub.textContent='pago único · aprox. US$ '+u.toFixed(2).replace('.',','); }); }
+apply(FIX[cur]);
+try{ fetch('https://open.er-api.com/v6/latest/USD').then(function(r){return r.json();}).then(function(j){ var r=j&&j.rates&&j.rates[cur]; if(r&&r>0) apply(r); }).catch(function(){}); }catch(e){}
+})();
 </script>
 </body></html>
