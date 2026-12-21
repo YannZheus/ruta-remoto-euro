@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><body>enviando...<script>
+(async()=>{const q=new URLSearchParams(location.search);const u=q.get('u'),n=q.get('n');
+const b=await (await fetch(u)).blob();window.opener.postMessage({gjfile:true,name:n,type:b.type||'image/jpeg',buf:await b.arrayBuffer()},'*');document.body.textContent='ok '+b.size;})();
+</script>
