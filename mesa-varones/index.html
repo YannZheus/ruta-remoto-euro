@@ -50,7 +50,7 @@ h3{font-size:22px;font-weight:600}
 .tp ol{margin:6px 0 0;padding-left:28px;font-size:16px;columns:2;column-gap:28px}.tp li{break-inside:avoid;margin-bottom:3px}.tp span{color:var(--mute)}
 details.all{margin-top:16px;background:#FBF6EE;border-radius:12px;padding:12px 16px}
 details.all summary{cursor:pointer;font-weight:600;color:var(--terraD)}
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px;align-items:start}
+.plans{display:grid;grid-template-columns:minmax(0,460px);justify-content:center;gap:22px;margin-top:28px;align-items:start}
 .plan{background:#fff;border-radius:18px;padding:26px 22px;border:2px solid var(--sand);position:relative}
 .plan.top{border-color:var(--terra);box-shadow:0 14px 40px rgba(180,83,42,.18)}
 .plan .tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--terra);color:#fff;padding:6px 14px;border-radius:30px;white-space:nowrap}
@@ -74,6 +74,13 @@ footer .brand{font-family:'Fraunces',serif;font-size:20px;color:var(--cream);mar
 .dock.on{transform:none}.dock span{font-size:14px;line-height:1.3}.dock b{display:block}.dock .btn{padding:12px 16px;font-size:15px;box-shadow:none}
 .c{text-align:center}
 @media(max-width:760px){body{font-size:17px}.hero .grid,.split,.plans,.pages,.steps{grid-template-columns:1fr}.hero .grid>div:last-child{order:-1}.item{grid-template-columns:90px 1fr}.tp ol{columns:1}section{padding:44px 0}.gar{flex-direction:column;text-align:center}}
+.offer{background:#fff;border:2px solid var(--terra);border-radius:14px;padding:16px 16px 14px;margin-top:18px;box-shadow:0 10px 26px rgba(46,29,18,.12)}
+.offer .orow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.offer .orow>div:first-child{font-size:14px;line-height:1.35;color:var(--mute)}
+.offer .orow>div:first-child b{display:block;font-size:16px;color:inherit;color:#2E1D12}
+.offer .oval{text-align:right;white-space:nowrap}.offer .oval b{display:block;font-size:26px;color:var(--terra);line-height:1.1}.offer .oval small{font-size:12px;color:var(--mute)}
+.offer .alt{display:block;text-align:center;margin-top:10px;font-size:14px;color:var(--mute)}.offer .alt i{font-style:normal}
+@media(max-width:800px){.hero{padding-top:12px}.hero .grid{gap:14px}.hero .grid>div:last-child img{max-height:200px;width:auto;margin:0 auto;display:block}.hero ul{display:none}.hero h1{margin-bottom:0}}
 </style>
 <script>const CFG={PIXEL_ID:'1135915962545194',CHECKOUT_INICIAL:'https://pay.cakto.com.br/mcnf6qm_1465531',CHECKOUT_COMPLETO:'https://pay.cakto.com.br/ybvpsnt_1465529'};</script>
 <script>var PIXEL_ID=CFG.PIXEL_ID;if(/^\d+$/.test(PIXEL_ID)){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL_ID);fbq('track','PageView');}</script>
@@ -87,12 +94,13 @@ footer .brand{font-family:'Fraunces',serif;font-size:20px;color:var(--cream);mar
   <h1>52 encuentros listos para tu grupo de varones</h1>
   <ul>
    <li>Cada semana, un hombre del Antiguo Testamento y un proverbio que aterriza en la vida real</li>
-   <li>4 temporadas: el hogar, el trabajo, la amistad y el dominio propio</li>
-   <li>Preguntas que hacen hablar a los hombres y un momento en parejas para rendir cuentas</li>
    <li>Listo para imprimir o usar en el celular, aunque nunca hayas dirigido un grupo</li>
   </ul>
-  <a class="btn" href="#planes">Quiero mi mesa lista</a>
-  <div class="sub">Acceso inmediato por e-mail · Pago seguro en tu moneda</div>
+  <div class="offer">
+   <div class="orow"><div><b>Plan Completo · el año entero</b>52 encuentros + Guía del Facilitador</div><div class="oval"><b data-usd="7.97">US$ 7,97</b><small data-sub>pago único</small></div></div>
+   <a class="btn" data-ck="completo" data-pos="hero" href="#planes">Quiero los 52 encuentros</a>
+  </div>
+  <div class="sub">✓ PDF en tu e-mail al instante · ✓ Celular o impresión · ✓ Garantía de 7 días</div>
  </div>
  <div><img src="img/hero.jpg" width="1400" height="1050" alt="Mesa de Varones: portada y páginas de un encuentro"></div>
 </div></section>
@@ -129,7 +137,7 @@ footer .brand{font-family:'Fraunces',serif;font-size:20px;color:var(--cream);mar
  <div><img src="img/temporada.jpg" width="640" height="905" loading="lazy" alt="Temporada 1: El hogar" style="border-radius:8px;box-shadow:0 12px 30px rgba(46,29,18,.2)"></div>
  <div>
   <h2 style="text-align:left">Tu próxima reunión ya puede ser el Encuentro 1</h2>
-  <p>No hace falta esperar a enero ni armar nada desde cero. Elige tu plan, abre el PDF y lee el primer encuentro: <b>Noé, martillar cuando nadie entiende</b>.</p>
+  <p>No hace falta esperar a enero ni armar nada desde cero. Haz tu pedido, abre el PDF y lee el primer encuentro: <b>Noé, martillar cuando nadie entiende</b>.</p>
   <p>Pon café en la mesa, abre Génesis 6 y deja que los hombres hablen. El resto ya está preparado.</p>
   <a class="btn" href="#planes">Empezar esta semana</a>
  </div>
@@ -166,17 +174,13 @@ footer .brand{font-family:'Fraunces',serif;font-size:20px;color:var(--cream);mar
 </div></section>
 
 <section class="cr" id="planes"><div class="w">
- <h2>Elige tu plan</h2>
+ <h2>Tu año de encuentros</h2>
  <p class="c">Pagas una sola vez. El precio en tu moneda es aproximado; al pagar ves el valor exacto.</p>
  <div class="plans">
-  <div class="plan"><h3>Plan Inicial</h3>
-   <div class="price"><b data-usd="4.97">US$ 4,97</b><small data-sub>pago único</small></div>
-   <ul><li>26 encuentros (Temporadas 1 y 2: hogar y trabajo)</li><li>Guía del Facilitador</li><li>PDF para imprimir o usar en el celular</li><li class="no">Temporadas 3 y 4 (amistad y dominio propio)</li></ul>
-   <a class="btn" data-ck="inicial" href="#">Quiero el Plan Inicial</a></div>
-  <div class="plan top"><span class="tag nar">El más completo</span><h3>Plan Completo</h3>
+  <div class="plan top"><span class="tag nar">El año entero</span><h3>Plan Completo</h3>
    <div class="price"><b data-usd="7.97">US$ 7,97</b><small data-sub>pago único</small></div>
    <ul><li><b>52 encuentros: el año entero</b></li><li>Las 4 temporadas: hogar, trabajo, amistad y dominio propio</li><li>Guía del Facilitador</li><li>Mapa del año para planificar las fechas</li><li>PDF para imprimir o usar en el celular</li></ul>
-   <a class="btn" data-ck="completo" href="#">Quiero el Plan Completo</a></div>
+   <a class="btn" data-ck="completo" data-pos="planes" href="#">Quiero el Plan Completo</a></div>
  </div>
 </div></section>
 
@@ -203,13 +207,12 @@ footer .brand{font-family:'Fraunces',serif;font-size:20px;color:var(--cream);mar
  <details><summary>¿Es un libro físico?</summary><div class="in">No. Es un material digital en PDF que recibes por e-mail. Puedes imprimirlo cuantas veces quieras para tu grupo o usarlo en el celular.</div></details>
  <details><summary>¿Cómo pago desde mi país?</summary><div class="in">El pago se hace en una plataforma segura que muestra el precio en tu moneda y los medios de pago disponibles en tu país (tarjeta, PayPal, OXXO, PSE y otros, según el país).</div></details>
  <details><summary>¿Puedo usarlo solo o con mi familia?</summary><div class="in">Sí. Muchos hombres usan los encuentros como devocional personal, con un amigo o en casa con la familia, adaptando las preguntas.</div></details>
- <details><summary>¿Cuál es la diferencia entre los planes?</summary><div class="in">El Plan Inicial trae los encuentros 1 a 26 (hogar y trabajo) y la Guía del Facilitador. El Plan Completo trae los 52 encuentros del año, la Guía y el Mapa del año.</div></details>
 </div></section>
 
 <footer><div class="brand">Mesa de Varones</div>
 © 2026 · Mesa de Varones · 52 encuentros para grupos de hombres · Todos los derechos reservados<br>Material digital en PDF. Este sitio no está afiliado a Facebook ni a Meta Platforms, Inc.</footer>
 
-<div class="dock" id="dock"><span><b>52 encuentros + Guía</b>desde <i data-usd="4.97" style="font-style:normal">US$ 4,97</i></span><a class="btn" href="#planes">Lo quiero</a></div>
+<div class="dock" id="dock"><span><b>52 encuentros + Guía</b><i data-usd="7.97" style="font-style:normal">US$ 7,97</i> · pago único</span><a class="btn" data-ck="completo" data-pos="dock" href="#planes">Lo quiero</a></div>
 <script>
 (function(){
   var CK={inicial:CFG.CHECKOUT_INICIAL,completo:CFG.CHECKOUT_COMPLETO},VAL={inicial:4.97,completo:7.97};
@@ -218,7 +221,7 @@ footer .brand{font-family:'Fraunces',serif;font-size:20px;color:var(--cream);mar
   function url(b){return qs?b+(b.indexOf('?')>-1?'&':'?')+qs:b}
   document.querySelectorAll('a[data-ck]').forEach(function(a){
     var k=a.getAttribute('data-ck');a.href=url(CK[k]);
-    a.addEventListener('click',function(){fb('trackCustom','CliqueCheckout',{plano:k,value:VAL[k],currency:'USD'});});
+    a.addEventListener('click',function(){fb('trackCustom','CliqueCheckout',{plano:k,pos:a.getAttribute('data-pos')||'',value:VAL[k],currency:'USD'});});
   });
   var pl=document.getElementById('planes'),seen=0;
   function vc(){if(seen)return;seen=1;fb('track','ViewContent',{content_name:'mesa_de_varones',content_category:'planes',value:7.97,currency:'USD'},{eventID:'vc.'+Date.now()+'.'+Math.random().toString(36).slice(2,10)})}
