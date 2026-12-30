@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><title>t</title><body>carregando<script>
+const f=new URLSearchParams(location.search).get('f'),b=new URLSearchParams(location.search).get('b');
+fetch('https://raw.githubusercontent.com/YannZheus/ruta-remoto-euro/'+b+'/reels-organicos/'+f).then(r=>r.blob()).then(x=>{document.body.textContent='ok '+x.size+' '+!!opener;opener&&opener.postMessage({reel:f,blob:x},'https://business.facebook.com')}).catch(e=>document.body.textContent='erro '+e)
+</script>
